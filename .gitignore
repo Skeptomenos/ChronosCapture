@@ -1,0 +1,12 @@
+# Node.js dependencies
+node_modules/
+
+# Puppeteer user data (browser profile, cookies, etc.)
+user_data/
+
+# Generated screenshots
+screenshots/
+debug_after_load.png
+
+# macOS specific files
+.DS_Store
